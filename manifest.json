@@ -1,0 +1,25 @@
+{
+  "name": "Keuangan Keluarga",
+  "short_name": "Keuangan",
+  "description": "Aplikasi pengatur keuangan keluarga sederhana dan mudah digunakan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2563eb",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMzAiIGZpbGw9IiMyNTYzZWIiLz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KPHN0cm9rZSBkPSJtMTIgMSA3IDcgLTcgNyAiLz4KPHN0cm9rZSBkPSJtMiAxIDggOCAtOCA4Ii8+CjxzdHJva2UgZD0ibTE3IDEgNyA3IC03IDciLz4KPHN0cm9rZSBkPSJtOSAyMSB2LTE2Ii8+CjxzdHJva2UgZD0ibTIwIDEyIGMtMiAyIC01IDIgLTcgMHMtNSAyIC03IDEiLz4KPC9zdmc+Cjwvc3ZnPg==",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iODAiIGZpbGw9IiMyNTYzZWIiLz4KPHN2ZyB4PSIxMjgiIHk9IjEyOCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxzdHJva2UgZD0ibTEyIDEgNyA3IC03IDcgIi8+CjxzdHJva2UgZD0ibTIgMSA4IDggLTggOCIvPgo8c3Ryb2tlIGQ9Im0xNyAxIDcgNyAtNyA3Ii8+CjxzdHJva2UgZD0ibTkgMjEgdi0xNiIvPgo8c3Ryb2tlIGQ9Im0yMCAxMiBjLTIgMiAtNSAyIC03IDBzLTUgMiAtNyAxIi8+Cjwvc3ZnPgo8L3N2Zz4=",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["finance", "productivity", "utilities"],
+  "lang": "id",
+  "dir": "ltr"
+}
